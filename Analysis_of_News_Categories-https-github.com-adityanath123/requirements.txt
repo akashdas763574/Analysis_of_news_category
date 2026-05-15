@@ -1,0 +1,7 @@
+streamlit==1.55.0
+pandas==2.2.2
+requests
+matplotlib
+seaborn
+streamlit-autorefresh
+textblob
