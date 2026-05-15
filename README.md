@@ -1,4 +1,5 @@
-# Analysis_of_news_category 
+# Analysis_of_news_category
+Project Description
 
 Analysis of News Category is a data analysis and machine learning project that focuses on analyzing and classifying news articles into different categories. The project uses data preprocessing, visualization, and classification techniques to understand patterns in news content and improve category prediction accuracy.
 
@@ -9,6 +10,7 @@ Visualization of news categories and trends
 Text analysis using NLP techniques
 News category classification using Machine Learning
 Performance evaluation of models
+
 Technologies Used
 Python
 Pandas
@@ -16,6 +18,7 @@ NumPy
 Matplotlib / Seaborn
 Scikit-learn
 NLP techniques
+
 Objectives
 Analyze large collections of news articles
 Identify relationships between different news categories
